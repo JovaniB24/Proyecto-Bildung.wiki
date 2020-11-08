@@ -1,11 +1,4 @@
-Welcome to the Proyecto-Bildung wiki!
-Innovacción Virtual: Segundo ciclo general 
 
-Mega Hackathon 
-
-Smart education for the future 
-
-Proyecto Bildung 
 
 “la educación online es una oportunidad para los docentes de poner en juego su saber pedagógico y didáctico” 
 
